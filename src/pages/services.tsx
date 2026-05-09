@@ -15,12 +15,6 @@ const services = [
     icon: "⚛️",
   },
   {
-    title: "Performance Optimization",
-    description: "Improve load speed, accessibility, and user experience.",
-    details: ["Load speed improvements", "SEO optimization", "Accessibility compliance"],
-    icon: "⚡",
-  },
-  {
     title: "Landing Page Creation",
     description: "Create high-converting landing pages with clear messaging.",
     details: ["Conversion-focused design", "Brand alignment", "Fast deployment"],
@@ -86,7 +80,7 @@ const ServicesPage = () => {
           </p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="flex flex-wrap justify-center gap-6">
           {services.map((service, index) => (
             <button
               key={service.title}

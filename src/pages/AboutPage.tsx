@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTheme } from "@/context/useTheme";
 import FadeIn from "@/animations/FadeIn";
-import heroImage from "@/assets/hero.png";
+import heroImage from "@/assets/hero.jpg";
 import { Link } from "react-router";
 import {
   Camera, Code2, PenTool, Music, Gamepad2, Dumbbell, Globe, BookOpen, MapPin, CheckCircle,

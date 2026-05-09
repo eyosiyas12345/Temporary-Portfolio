@@ -5,20 +5,20 @@ import { useTheme } from "@/context/useTheme";
 const CONTACT_CHANNELS = [
   {
     title: "Email",
-    value: "dagti@gmail.com",
-    href: "mailto:dagti@gmail.com",
+    value: "eyosiyasgezahegn326@gmail.com",
+    href: "mailto:eyosiyasgezahegn326@gmail.com",
     description: "Best for project inquiries and collaboration.",
   },
   {
     title: "LinkedIn",
-    value: "linkedin.com/in/dagti",
-    href: "https://www.linkedin.com/in/dagti",
+    value: "linkedin.com/in/eyosiyas-gezahegn-6b0bb7304",
+    href: "https://www.linkedin.com/in/eyosiyas-gezahegn-6b0bb7304/",
     description: "For professional networking and opportunities.",
   },
   {
     title: "GitHub",
-    value: "github.com/dagti",
-    href: "https://github.com/dagti",
+    value: "github.com/eyosiyas12345",
+    href: "https://github.com/eyosiyas12345",
     description: "Explore code samples and open-source work.",
   },
 ] as const;
@@ -71,7 +71,7 @@ const ContactPage = () => {
       ].join("\n"),
     );
 
-    window.open(`mailto:dagti@gmail.com?subject=${subject}&body=${body}`, "_blank");
+    window.open(`mailto:eyosiyasgezahegn326@gmail.com?subject=${subject}&body=${body}`, "_blank");
     setSubmitted(true);
   };
 

@@ -25,15 +25,15 @@ export interface InterestItem {
 
 export const ABOUT_BIO: AboutBio = {
   text:
-    "Dagim Tesfaye is a Full-Stack Developer & UI Engineer with 3+ years of experience building clean, performant, and accessible web applications. Based in Ethiopia, he specializes in modern JavaScript/TypeScript ecosystems including React, Node.js, and Tailwind CSS.\n\nWith a BSc in Computer Science from Addis Ababa Science and Technology University, Dagim combines academic foundations with hands-on experience delivering production-grade software. His approach centers on turning complex problems into simple, elegant solutions — prioritizing user experience, code quality, and performance at every layer.\n\nWhen he's not crafting digital experiences, Dagim contributes to open source projects, writes about web development, and explores the intersection of technology and design.",
+    "I'm Eyosiyas Gezahegn a Full-Stack Developer, Mobile App Developer & UI Designer with 4 years of Software Engineering learning journey I got a strong theoretical foundation. Based in Ethiopia, I specializes in modern JavaScript/TypeScript ecosystems including React, Node.js, and Tailwind CSS.\n\nCurrently attending BSc in Software Engineering from Addis Ababa Science and Technology University, This let me combine academic foundations with hands-on experience delivering production-grade software. my approach centers on turning complex problems into simple, elegant solutions — prioritizing user experience, code quality, and performance at every layer.\n\n",
 };
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
-    role: "Freelance Full-Stack Developer",
+    role: "Strugling to Get Chance",
     timeframe: "2023–Present",
     description:
-      "Delivering end-to-end web solutions for diverse clients, from startups to established businesses.",
+      "I was applying for different with strong passion , and I got some internship opotunities",
     highlights: [
       "Built responsive web applications using React, TypeScript, and Tailwind CSS",
       "Designed and implemented RESTful APIs with Node.js and Express",
@@ -41,22 +41,11 @@ export const EXPERIENCE: ExperienceItem[] = [
       "Achieved 95%+ client satisfaction rate through iterative feedback",
     ],
   },
-  {
-    role: "Open Source Contributor",
-    timeframe: "2022–Present",
-    description:
-      "Actively contributing to community-driven projects and developer tools.",
-    highlights: [
-      "Contributed bug fixes and feature improvements to open source repositories",
-      "Collaborated with distributed teams on code review and feature design",
-      "Published reusable components and utility libraries",
-    ],
-  },
 ];
 
 export const EDUCATION: EducationItem[] = [
   {
-    degree: "BSc in Computer Science",
+    degree: "BSc in Software Engineering",
     school: "Addis Ababa Science and Technology University",
     description:
       "Focused on software engineering, algorithms, and data structures.",
@@ -65,44 +54,24 @@ export const EDUCATION: EducationItem[] = [
 
 export const INTERESTS: InterestItem[] = [
   {
-    name: "Photography / Visual Arts",
+    name: "Exploring facts / Dedication",
     icon: "Camera",
-    description: "Capturing moments and finding beauty in everyday scenes",
+    description: "Digging out facts and understanding the nature",
   },
   {
-    name: "Open Source Contribution",
+    name: "Communication",
     icon: "Code2",
-    description: "Giving back to the developer community",
+    description: "Listening to others and sharing my ideas",
   },
   {
-    name: "Tech Blogging / Writing",
+    name: "Planning/ Scheduling the Future",
     icon: "PenTool",
-    description: "Sharing knowledge and experiences through writing",
+    description: "Deciding the future path by by small pen",
   },
   {
-    name: "Music / Production",
+    name: "Spritual Songs / Singing",
     icon: "Music",
-    description: "Exploring sound design and music creation",
-  },
-  {
-    name: "Gaming",
-    icon: "Gamepad2",
-    description: "Strategy and story-driven games",
-  },
-  {
-    name: "Fitness / Sports",
-    icon: "Dumbbell",
-    description: "Staying active and disciplined",
-  },
-  {
-    name: "Travel",
-    icon: "Globe",
-    description: "Exploring new cultures and perspectives",
-  },
-  {
-    name: "Reading",
-    icon: "BookOpen",
-    description: "Constant learner across tech and fiction",
+    description: "Give time for my spritual life",
   },
 ];
 
